@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi, I'm Amit Waghmare 👋
 
-<!--
-**waghmare-amit/waghmare-amit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+I'm an Electronics & Telecommunication Engineering graduate (2026) and the Founder of **TMT Creative House**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building software that solves real-world problems, with a strong interest in:
+
+- Full Stack Development
+- AI & Automation
+- Backend Engineering
+- Trading Technology
+- Digital Products
+
+Currently, I'm focused on building scalable applications and continuously improving my software engineering skills.
+
+---
+
+## 💻 Tech Stack
+
+### Languages
+- Python
+- Java
+- JavaScript
+- HTML
+- CSS
+
+### Databases
+- MongoDB
+- SQL
+- SQLite
+
+### Tools & Technologies
+- Git
+- GitHub
+- VS Code
+- FastAPI
+- React
+- Next.js
+- Vercel
+- Microsoft Excel
+
+---
+
+## 📌 Featured Projects
+
+### 📝 Blog Platform
+A modern full-stack blogging platform with authentication and content management.
+
+### 📅 Booking System
+A responsive booking application with reservation management.
+
+### 🤖 AI Lead Generation
+An AI-powered system that discovers, scores, and qualifies leads automatically.
+
+### 📊 Algorithmic Trading Platform
+A platform for strategy testing, trade analysis, and automated execution.
+
+---
+
+## 🌱 Currently Learning
+
+- AI Engineering
+- FastAPI
+- System Design
+- Cloud Deployment
+- Large Language Models (LLMs)
+
+---
+
+## 📫 Connect With Me
+
+📧 **Email:** amitwaghmare95711@gmail.com
+
+💼 **LinkedIn**
+https://linkedin.com/in/waghmareamit
+
+🐙 **GitHub**
+https://github.com/waghmare-amit
+
+---
+
+⭐ Thanks for visiting my profile!
